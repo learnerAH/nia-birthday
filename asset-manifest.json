@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/wania-birthday/static/css/main.29bda778.css",
+    "main.js": "/wania-birthday/static/js/main.5736df35.js",
+    "static/js/453.6e3b13d7.chunk.js": "/wania-birthday/static/js/453.6e3b13d7.chunk.js",
+    "index.html": "/wania-birthday/index.html",
+    "main.29bda778.css.map": "/wania-birthday/static/css/main.29bda778.css.map",
+    "main.5736df35.js.map": "/wania-birthday/static/js/main.5736df35.js.map",
+    "453.6e3b13d7.chunk.js.map": "/wania-birthday/static/js/453.6e3b13d7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.29bda778.css",
+    "static/js/main.5736df35.js"
+  ]
+}
